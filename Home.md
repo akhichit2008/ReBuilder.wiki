@@ -1,13 +1,31 @@
 # ReBuilder GitHub Documentation
 
 ***
-ReBuilder is a Reinforcement learning model that can generate virtual cities with given requirements. It also comes with a built-in python based simple city visualizing tool.
+## ReBuilder: A Reinforcement Learning Model for Generating Virtual Cities
 
-ReBuilder includes two components - a world generator and a visualization utility 
+ReBuilder is a powerful reinforcement learning model that can generate virtual cities with any given requirements. It comes with a built-in Python-based city visualizing tool, making it easy to see the results of your simulations.
 
-The city visualizing utility is a simple pygame 2D city interface with a mapped set of assets like buildings,roads,fountains etc. The data regarding the virtual world can be given to the utility through a JSON map file.
+ReBuilder includes two components: a world generator and a visualization utility. The world generator produces a custom JSON map with the help of reinforcement learning. This map is then fed to the visualization utility, which renders a 2D city interface with a mapped set of assets like buildings, roads, and fountains.
 
-The generator produces a custom JSON map with the help of reinforcement learning that is directly fed to the visualization utility.
+ReBuilder is still under development, but it has the potential to revolutionize the way we create virtual cities. With ReBuilder, you can easily create realistic and detailed cities that meet your specific needs.
 
+### _**Features**_
+
+ReBuilder can generate cities with any given requirements. You can specify the size of the city, the density of the buildings, and the types of assets that you want to include.
+
+ReBuilder comes with a built-in visualization utility, making it easy to see the results of your simulations. You can also export the JSON map to other applications.
+
+
+### _**Applications**_
+
+ReBuilder can be used for a variety of applications, including:
+
+**Video games**: ReBuilder can be used to create virtual cities for video games. This could be used to create realistic and detailed cityscapes for open-world games, or to create custom cities for strategy games.
+
+**Architectural simulations**: ReBuilder can be used to simulate the design and construction of cities. This could be used to test the feasibility of new urban planning schemes, or to assess the impact of climate change on cities.
+
+### _**Contributing**_
+
+ReBuilder is an open-source project, and we welcome contributions from the community. If you have any ideas for how to improve ReBuilder, please feel free to open an issue or submit a pull request.
 
 Note : This project is under development
